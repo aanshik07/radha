@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">NaamJapper</string>
+    <string name="device_admin_label">NaamJapper Focus Admin</string>
+    <string name="device_admin_description">Supports optional Device Owner Lock Task Mode during pending hourly Naam Jap sessions while keeping emergency calling, incoming calls, and WhatsApp accessible.</string>
+    <string name="notification_channel_name">Hourly Sadhana Reminders</string>
+    <string name="notification_channel_description">Gentle hourly reminders to complete 108 Naam Jap repetitions.</string>
+    <string name="notification_pending_title">Radhe Radhe · Hourly Sadhana</string>
+    <string name="notification_pending_body">Your hourly 108 Naam Jap session is waiting. Take a peaceful moment now.</string>
+    <string name="nav_sadhana">Sadhana</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_themes">Themes</string>
+    <string name="nav_settings">Settings</string>
+    <string name="default_mantra">Radhe Radhe</string>
+    <string name="default_subtitle">Sri Vrindavan Dham · Hourly Sadhana</string>
+</resources>

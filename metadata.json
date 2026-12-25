@@ -1,0 +1,6 @@
+{
+  "name": "NaamJapper",
+  "description": "Hourly 108 Naam Jap devotional companion with peaceful Radha-inspired themes, persistent offline progress, and mindful device focus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
